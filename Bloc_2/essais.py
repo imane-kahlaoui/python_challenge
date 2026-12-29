@@ -2,7 +2,9 @@
 #1.Demande un nombre et dis s’il est pair ou impair, avec %. Essaie 0, 7 et -4.
 #2.Reprends le premier exemple avec 17, 18 et 19. Prévois la réponse avant de lancer.
 a = int(input("Saisir un entier :"))
-if a % 2 == 0 :
+if a == 0:
+    print("Zero")
+elif a % 2 == 0 :
     print("Pair")
 else:
     print("Impair")
