@@ -1,5 +1,4 @@
 #Le taxi en fonction
-
 def prix_course(compteur, heure):
     if (heure < 0 or heure > 23) or compteur  < 0:
         return "erreur"
@@ -7,7 +6,6 @@ def prix_course(compteur, heure):
         return compteur* 1.5
     else:
         return compteur
-
 
 assert prix_course(10, 19) == 10
 assert prix_course(10, 20) == 15.00
